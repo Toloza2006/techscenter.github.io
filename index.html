@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techs Center</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fuente retro -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-content container">
+            <div class="brand">
+                <img src="images/Isologo.png" alt="Isologo Techs Center" class="logo-img" />
+                <span class="logo-text">Techs Center</span>
+            </div>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+                <ul id="primary-navigation" class="nav-list">
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Acerca</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h2>Bienvenido a Techs Center</h2>
+                <p>Techs Center es un espacio dedicado a crear soluciones digitales accesibles y profesionales para emprendedores, negocios locales y proyectos personales.
+Nos especializamos en landing pages, sitios web básicos y diseño web adaptable, combinando desarrollo moderno con herramientas de IA para entregar resultados rápidos y de calidad.
+
+Esto es solo el comienzo: seguimos creciendo para ofrecer más servicios tecnológicos en el futuro.
+
+ Consultas y cotizaciones por <a href=#contact>Mensaje</a>.</p>
+                <a href="#services" class="btn">Ver servicios</a>
+            </div>
+        </section>
+
+        <section id="about" class="about container">
+            <h3>Acerca de</h3>
+            <p>Techs Center es un proyecto dedicado a brindar soluciones digitales simples, modernas y accesibles, pensado especialmente para emprendedores, pequeñas empresas y creadores que necesitan presencia online sin complicaciones.Trabajamos combinando desarrollo web con herramientas de inteligencia artificial, logrando resultados rápidos, profesionales y adaptados a tus necesidades.
+
+Este es solo el comienzo. Techs Center crecerá para ofrecer más servicios tecnológicos, herramientas digitales y soluciones para negocios.</p>
+        </section>
+
+        <section id="services" class="services container">
+            <h3>Servicios</h3>
+            <div class="services-grid">
+                <article class="service">
+                    <h4>Desarrollo Web</h4>
+                    <p>Diseño de Landing Pages</p>
+                </article>
+                <article class="service">
+                    <h4>Diseño UI/UX</h4>
+                    <p>Diseños centrados en el usuario y prototipos.</p>
+                </article>
+                <article class="service">
+                    <h4>Soporte y Mantenimiento</h4>
+                    <p>Asistencia continua y actualizaciones.</p>
+                </article>
+                <article class="service">
+                    <h4>Sitios Webs Informativos</h4>
+                    <p>Web para presentar tu negocio/emprendimiento a tus clientes</p>
+                </article>
+                <article class="service">
+                    <h4>Configuración de Dominio y Hosting</h4>
+                    <p>Nos ocupamos de todo el proceso técnico para que tu sitio web esté en línea y accesible para tus visitantes.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="contact container">
+            <h3>Contacto</h3>
+            <form id="contact-form" data-endpoint="https://formspree.io/f/yourFormId">
+                <label for="name">Nombre</label>
+                <input id="name" name="name" type="text" />
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" />
+
+                <label for="message">Mensaje</label>
+                <textarea id="message" name="message"></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+            <div id="form-notification" class="form-notification" aria-live="polite" hidden></div>
+            <!-- WhatsApp quick contact -->
+            <div class="whatsapp-contact">
+                <a href="https://wa.me/3512133377" target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp">
+                    <img src="images/WhatsAppButtonGreenSmall.png" alt="WhatsApp" />
+                    <span class="wa-text">Chateá por WhatsApp</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 Techs Center. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="java.js"></script>
+</body>
+</html>

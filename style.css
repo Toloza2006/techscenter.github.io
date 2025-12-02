@@ -1,0 +1,317 @@
+
+
+/* ==== RESETEO BÁSICO Y ESTILO RETRO GLOBAL ==== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    font-family: 'Press Start 2P', cursive;
+    image-rendering: pixelated;
+    line-height: 1.6;
+    background-image: 
+        repeating-linear-gradient(0deg, #111 0px, #111 8px, #000 8px, #000 16px),
+        repeating-linear-gradient(90deg, #111 0px, #111 8px, #000 8px, #000 16px);
+    background-size: 16px 16px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ==== HEADER + LOGO ==== */
+.site-header {
+    background: #000;
+    border-bottom: 8px solid #00ff41;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 12px 0;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-img {
+    height: 56px;
+    image-rendering: pixelated;
+    filter: drop-shadow(0 0 8px #00ff41);
+    transition: transform 0.25s ease;
+}
+
+.logo-img:hover {
+    transform: scale(1.06);
+}
+
+.logo-text {
+    color: #00ff41;
+    text-shadow: 4px 4px 0 #000;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+/* ==== NAVEGACIÓN ==== */
+.nav-toggle {
+    display: none;
+    background: #ff0044;
+    color: white;
+    border: 4px solid #fff;
+    padding: 10px 15px;
+    font-family: 'Press Start 2P', cursive;
+    cursor: pointer;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-list a {
+    color: #00ffff;
+    text-decoration: none;
+    text-shadow: 3px 3px 0 #000;
+    transition: all 0.2s;
+}
+
+.nav-list a:hover {
+    color: #ff00ff;
+    transform: translateY(-4px);
+    text-shadow: 5px 5px 0 #000;
+}
+
+/* ==== HERO ==== */
+.hero {
+    margin-top: 120px;
+    padding: 60px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #001133 0%, #000 100%);
+    border: 8px solid #00ffff;
+    box-shadow: 0 0 30px #00ffff inset;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    color: #00ff41;
+    text-shadow: 5px 5px 0 #ff0044;
+    margin-bottom: 30px;
+    animation: glitch 3s infinite;
+}
+
+@keyframes glitch {
+    0%,100% { text-shadow: 5px 5px 0 #ff0044; }
+    20% { text-shadow: -5px -5px 0 #00ffff; }
+    40% { text-shadow: 5px -5px 0 #ffff00; }
+    60% { text-shadow: -5px 5px 0 #ff00ff; }
+    80% { text-shadow: 5px 5px 0 #00ff41; }
+}
+
+.hero p {
+    font-size: 1rem;
+    margin: 30px auto;
+    max-width: 900px;
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    border: 4px dashed #00ff41;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff0044;
+    color: white;
+    padding: 15px 30px;
+    border: 6px solid #fff;
+    text-decoration: none;
+    margin-top: 20px;
+    box-shadow: 8px 8px 0 #000;
+    transition: all 0.2s;
+}
+
+.btn:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 12px 12px 0 #000;
+    background: #ff00aa;
+}
+
+/* ==== SECCIONES ==== */
+section {
+    padding: 60px 20px;
+    border-bottom: 8px solid #ff00ff;
+}
+
+h3 {
+    font-size: 2.2rem;
+    color: #ffff00;
+    text-shadow: 4px 4px 0 #000;
+    margin-bottom: 40px;
+    text-align: center;
+    position: relative;
+    z-index: 3; /* keep headings above hovered cards */
+}
+
+.services-grid {
+    display: grid;
+    /* Prefer 3 columns on wide screens, but collapse on smaller widths */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.service {
+    background: #111;
+    padding: 25px;
+    border: 6px solid #00ffff;
+    text-align: center;
+    transition: transform 0.35s cubic-bezier(.2,.8,.2,1), box-shadow 0.35s;
+    position: relative;
+}
+
+.service:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 0 #00ffff;
+    z-index: 2; /* so it appears above siblings */
+}
+
+.service h4 {
+    color: #ff00ff;
+    margin-bottom: 15px;
+}
+
+/* ==== FORMULARIO ==== */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #111;
+    padding: 30px;
+    border: 6px solid #ffff00;
+}
+
+label {
+    display: block;
+    margin: 15px 0 5px;
+    color: #00ff41;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    background: #000;
+    border: 4px solid #fff;
+    color: white;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.9rem;
+}
+
+button[type="submit"] {
+    margin-top: 20px;
+    background: #00ff41;
+    color: black;
+    padding: 15px 30px;
+    border: 6px solid #fff;
+    cursor: pointer;
+    font-family: 'Press Start 2P', cursive;
+}
+
+button[type="submit"]:hover {
+    background: #00ffff;
+}
+
+/* ==== FOOTER ==== */
+.site-footer {
+    background: #000;
+    padding: 30px 0;
+    text-align: center;
+    border-top: 8px solid #ff0044;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
+    .nav-toggle { display: block; }
+    .nav-list {
+        position: fixed;
+        top: 100px;
+        left: -100%;
+        width: 100%;
+        background: #000;
+        flex-direction: column;
+        padding: 30px 0;
+        transition: left 0.4s;
+    }
+    .nav-list.active { left: 0; }
+    .nav-list a { 
+        display: block; 
+        padding: 20px; 
+        font-size: 1.4rem; 
+    }
+    .logo-text { font-size: 1.4rem; }
+    .logo-img { height: 48px; }
+    .services-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+}
+
+@media (max-width: 1100px) {
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* WhatsApp contact button in Contact section */
+.whatsapp-contact {
+    margin-top: 18px;
+    text-align: center;
+}
+.whatsapp-contact a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    background: transparent;
+    padding: 6px 10px;
+    border-radius: 8px;
+}
+.whatsapp-contact img {
+    height: 44px;
+    width: auto;
+    image-rendering: auto;
+    filter: drop-shadow(0 3px 6px rgba(0,0,0,0.6));
+}
+.whatsapp-contact .wa-text {
+    color: #00ff41;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 480px) {
+    .whatsapp-contact img { height: 38px; }
+    .whatsapp-contact .wa-text { font-size: 0.8rem; }
+}
+
+/* Form notification */
+.form-notification {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-weight: 700;
+    box-shadow: 0 6px 0 rgba(0,0,0,0.5);
+}
+.form-notification.success { background: #00ff41; color: #000; }
+.form-notification.error { background: #ff0044; color: #fff; }
+
+/* Smooth scrolling for in-page links */
+html {
+    scroll-behavior: smooth;
+}
